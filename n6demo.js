@@ -8,6 +8,7 @@
 
   var S = {
     sk: {
+      cfW: 'Faktor {0} platí pre 70 kg, pre {1} kg vychádza <b>{2}</b> (Henssge 1992; v aplikácii od verzie Pro 5.10).',
       kK: 'Draslík (K⁺) v sklovci', vRes: 'od smrti · Madea 1989', vCi: '95 % interval: <b>{0} až {1} h</b> (± 20 h)', vBelow: 'Hodnota je pod rozsahom lineárnych metód: K⁺ zodpovedá veľmi krátkemu PMI. Appka ju neuvádza ako číslo.', vNeg: 'pod rozsahom metódy', vMeth: 'Metóda',
       vNote: 'Lineárne regresie platia zhruba 0 až 100 h po smrti. Appka pridáva model Zilg 2015 s vekom a teplotou okolia a hypoxantín ako kontrolu.',
       vCite: 'Sturner WQ, Gantner GE. The postmortem interval. A study of potassium in the vitreous humor. <i>Am J Clin Pathol.</i> 1964;42:137–144. · Madea B, Henssge C, Hönig W, Gerbracht A. References for determining the time of death by potassium in vitreous humor. <i>Forensic Sci Int.</i> 1989;40(3):231–243. · James RA, Hoadley PA, Sampson BG. Determination of the postmortem interval by sampling vitreous humour. <i>Am J Forensic Med Pathol.</i> 1997;18(2):158–162.',
@@ -21,7 +22,7 @@
       hImp: 'Telo nemôže byť teplejšie než 37,2 °C pri týchto vstupoch; v appke dostanete vysvetlenie, nie číslo.',
       hTa: 'Rektálna teplota musí byť vyššia než teplota okolia.',
       hNote: 'Štandardné telo 37,2 °C, dvojexponenciálny model chladnutia. Appka pridáva asistenta korekčného faktora, Glaisterovo pravidlo na kontrolu a zápis do zápisnice.',
-      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175.',
+      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175. · Henssge C. Rectal temperature time of death nomogram: dependence of corrective factors on the body weight under stronger thermic insulation conditions. <i>Forensic Sci Int.</i> 1992;54(1):51–66.',
       glu: 'Glukóza', lac: 'Laktát', matrix: 'Materiál', vit: 'sklovec', csf: 'likvor', tRes: 'Traubov index',
       tHyper: 'Hyperglykémia', tHyperT: 'Index nad prahom pre {0} (> {1} mg/dl). Appka odporučí doplniť β-hydroxybutyrát a HbA1c.',
       tLow: 'Nízky index, nediagnostický', tLowT: 'Súčet pod 160 mg/dl hypoglykémiu nedokazuje: glukóza po smrti klesá glykolýzou. Appka vysvetlí, čím sa hypoglykémia dokazuje.',
@@ -33,6 +34,7 @@
       cats: { thanatology: 'Tanatológia', trauma: 'Trauma', toxicology: 'Toxikológia', biochem: 'Biochémia', cardio: 'Kardiopatológia', identity: 'Identifikácia', anthro: 'Antropológia', micro: 'Mikroskopia', tools: 'Nástroje', 'case': 'Prípad' }
     },
     en: {
+      cfW: 'The factor {0} applies to 70 kg; for {1} kg it becomes <b>{2}</b> (Henssge 1992; in the app from Pro 5.10).',
       kK: 'Vitreous potassium (K⁺)', vRes: 'since death · Madea 1989', vCi: '95 % interval: <b>{0} to {1} h</b> (± 20 h)', vBelow: 'The value is below the range of the linear methods: the K⁺ corresponds to a very short PMI. The app does not report it as a number.', vNeg: 'below the method range', vMeth: 'Method',
       vNote: 'The linear regressions apply roughly 0 to 100 h after death. The app adds the Zilg 2015 model with age and ambient temperature, and hypoxanthine as a cross-check.',
       vCite: 'Sturner WQ, Gantner GE. The postmortem interval. A study of potassium in the vitreous humor. <i>Am J Clin Pathol.</i> 1964;42:137–144. · Madea B, Henssge C, Hönig W, Gerbracht A. References for determining the time of death by potassium in vitreous humor. <i>Forensic Sci Int.</i> 1989;40(3):231–243. · James RA, Hoadley PA, Sampson BG. Determination of the postmortem interval by sampling vitreous humour. <i>Am J Forensic Med Pathol.</i> 1997;18(2):158–162.',
@@ -46,7 +48,7 @@
       hImp: 'The body cannot be warmer than 37.2 °C with these inputs; the app returns an explanation, not a number.',
       hTa: 'Rectal temperature must exceed the ambient temperature.',
       hNote: 'Standard body 37.2 °C, two-exponential cooling model. The app adds a corrective-factor assistant, the Glaister rule as a check and the report entry.',
-      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175.',
+      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175. · Henssge C. Rectal temperature time of death nomogram: dependence of corrective factors on the body weight under stronger thermic insulation conditions. <i>Forensic Sci Int.</i> 1992;54(1):51–66.',
       glu: 'Glucose', lac: 'Lactate', matrix: 'Matrix', vit: 'vitreous', csf: 'CSF', tRes: 'Traub index',
       tHyper: 'Hyperglycaemia', tHyperT: 'Index above the threshold for {0} (> {1} mg/dL). The app recommends adding β-hydroxybutyrate and HbA1c.',
       tLow: 'Low index, non-diagnostic', tLowT: 'A sum below 160 mg/dL does not prove hypoglycaemia: glucose falls after death through glycolysis. The app explains how hypoglycaemia is proven.',
@@ -58,6 +60,7 @@
       cats: { thanatology: 'Thanatology', trauma: 'Trauma', toxicology: 'Toxicology', biochem: 'Biochemistry', cardio: 'Cardiac pathology', identity: 'Identification', anthro: 'Anthropology', micro: 'Microscopy', tools: 'Tools', 'case': 'Case' }
     },
     de: {
+      cfW: 'Der Faktor {0} gilt für 70 kg, für {1} kg ergibt sich <b>{2}</b> (Henssge 1992; in der App ab Pro 5.10).',
       kK: 'Kalium (K⁺) im Glaskörper', vRes: 'seit dem Tod · Madea 1989', vCi: '95-%-Intervall: <b>{0} bis {1} h</b> (± 20 h)', vBelow: 'Der Wert liegt unterhalb des Bereichs der linearen Methoden: Das K⁺ entspricht einer sehr kurzen Liegezeit. Die App gibt ihn nicht als Zahl an.', vNeg: 'unterhalb des Methodenbereichs', vMeth: 'Methode',
       vNote: 'Die linearen Regressionen gelten etwa 0 bis 100 h nach dem Tod. Die App ergänzt das Modell Zilg 2015 mit Alter und Umgebungstemperatur sowie Hypoxanthin als Kontrolle.',
       vCite: 'Sturner WQ, Gantner GE. The postmortem interval. A study of potassium in the vitreous humor. <i>Am J Clin Pathol.</i> 1964;42:137–144. · Madea B, Henssge C, Hönig W, Gerbracht A. References for determining the time of death by potassium in vitreous humor. <i>Forensic Sci Int.</i> 1989;40(3):231–243. · James RA, Hoadley PA, Sampson BG. Determination of the postmortem interval by sampling vitreous humour. <i>Am J Forensic Med Pathol.</i> 1997;18(2):158–162.',
@@ -71,7 +74,7 @@
       hImp: 'Der Körper kann bei diesen Eingaben nicht wärmer als 37,2 °C sein; die App liefert eine Erklärung, keine Zahl.',
       hTa: 'Die Rektaltemperatur muss über der Umgebungstemperatur liegen.',
       hNote: 'Standardkörper 37,2 °C, doppelt exponentielles Abkühlungsmodell. Die App ergänzt einen Assistenten für den Korrekturfaktor, die Glaister-Regel als Kontrolle und den Protokolleintrag.',
-      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175.',
+      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175. · Henssge C. Rectal temperature time of death nomogram: dependence of corrective factors on the body weight under stronger thermic insulation conditions. <i>Forensic Sci Int.</i> 1992;54(1):51–66.',
       glu: 'Glukose', lac: 'Laktat', matrix: 'Material', vit: 'Glaskörper', csf: 'Liquor', tRes: 'Traub-Index',
       tHyper: 'Hyperglykämie', tHyperT: 'Index über der Schwelle für {0} (> {1} mg/dl). Die App empfiehlt, β-Hydroxybutyrat und HbA1c zu ergänzen.',
       tLow: 'Niedriger Index, nicht diagnostisch', tLowT: 'Eine Summe unter 160 mg/dl beweist keine Hypoglykämie: Glukose fällt nach dem Tod durch Glykolyse. Die App erklärt, womit eine Hypoglykämie belegt wird.',
@@ -83,6 +86,7 @@
       cats: { thanatology: 'Thanatologie', trauma: 'Trauma', toxicology: 'Toxikologie', biochem: 'Biochemie', cardio: 'Kardiopathologie', identity: 'Identifizierung', anthro: 'Anthropologie', micro: 'Mikroskopie', tools: 'Werkzeuge', 'case': 'Fall' }
     },
     es: {
+      cfW: 'El factor {0} vale para 70 kg; para {1} kg resulta <b>{2}</b> (Henssge 1992; en la aplicación desde Pro 5.10).',
       kK: 'Potasio (K⁺) en humor vítreo', vRes: 'desde la muerte · Madea 1989', vCi: 'Intervalo del 95 %: <b>{0} a {1} h</b> (± 20 h)', vBelow: 'El valor está por debajo del rango de los métodos lineales: el K⁺ corresponde a un IPM muy corto. La aplicación no lo muestra como número.', vNeg: 'por debajo del rango del método', vMeth: 'Método',
       vNote: 'Las regresiones lineales son válidas aproximadamente de 0 a 100 h tras la muerte. La aplicación añade el modelo Zilg 2015 con edad y temperatura ambiente, y la hipoxantina como control.',
       vCite: 'Sturner WQ, Gantner GE. The postmortem interval. A study of potassium in the vitreous humor. <i>Am J Clin Pathol.</i> 1964;42:137–144. · Madea B, Henssge C, Hönig W, Gerbracht A. References for determining the time of death by potassium in vitreous humor. <i>Forensic Sci Int.</i> 1989;40(3):231–243. · James RA, Hoadley PA, Sampson BG. Determination of the postmortem interval by sampling vitreous humour. <i>Am J Forensic Med Pathol.</i> 1997;18(2):158–162.',
@@ -96,7 +100,7 @@
       hImp: 'El cuerpo no puede estar a más de 37,2 °C con estas entradas; la aplicación devuelve una explicación, no un número.',
       hTa: 'La temperatura rectal debe superar la ambiente.',
       hNote: 'Cuerpo estándar de 37,2 °C, modelo biexponencial de enfriamiento. La aplicación añade un asistente del factor de corrección, la regla de Glaister como control y la entrada en el informe.',
-      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175.',
+      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175. · Henssge C. Rectal temperature time of death nomogram: dependence of corrective factors on the body weight under stronger thermic insulation conditions. <i>Forensic Sci Int.</i> 1992;54(1):51–66.',
       glu: 'Glucosa', lac: 'Lactato', matrix: 'Matriz', vit: 'humor vítreo', csf: 'LCR', tRes: 'Índice de Traub',
       tHyper: 'Hiperglucemia', tHyperT: 'Índice por encima del umbral para {0} (> {1} mg/dl). La aplicación recomienda añadir β-hidroxibutirato y HbA1c.',
       tLow: 'Índice bajo, no diagnóstico', tLowT: 'Una suma inferior a 160 mg/dl no demuestra hipoglucemia: la glucosa baja tras la muerte por glucólisis. La aplicación explica cómo se demuestra la hipoglucemia.',
@@ -108,6 +112,7 @@
       cats: { thanatology: 'Tanatología', trauma: 'Trauma', toxicology: 'Toxicología', biochem: 'Bioquímica', cardio: 'Cardiopatología', identity: 'Identificación', anthro: 'Antropología', micro: 'Microscopía', tools: 'Herramientas', 'case': 'Caso' }
     },
     pt: {
+      cfW: 'O fator {0} vale para 70 kg; para {1} kg resulta <b>{2}</b> (Henssge 1992; no aplicativo a partir do Pro 5.10).',
       kK: 'Potássio (K⁺) no humor vítreo', vRes: 'desde a morte · Madea 1989', vCi: 'Intervalo de 95 %: <b>{0} a {1} h</b> (± 20 h)', vBelow: 'O valor está abaixo da faixa dos métodos lineares: o K⁺ corresponde a um IPM muito curto. O aplicativo não o relata como número.', vNeg: 'abaixo da faixa do método', vMeth: 'Método',
       vNote: 'As regressões lineares valem aproximadamente de 0 a 100 h após a morte. O aplicativo acrescenta o modelo Zilg 2015 com idade e temperatura ambiente, e a hipoxantina como controle.',
       vCite: 'Sturner WQ, Gantner GE. The postmortem interval. A study of potassium in the vitreous humor. <i>Am J Clin Pathol.</i> 1964;42:137–144. · Madea B, Henssge C, Hönig W, Gerbracht A. References for determining the time of death by potassium in vitreous humor. <i>Forensic Sci Int.</i> 1989;40(3):231–243. · James RA, Hoadley PA, Sampson BG. Determination of the postmortem interval by sampling vitreous humour. <i>Am J Forensic Med Pathol.</i> 1997;18(2):158–162.',
@@ -121,7 +126,7 @@
       hImp: 'O corpo não pode estar acima de 37,2 °C com estas entradas; o aplicativo devolve uma explicação, não um número.',
       hTa: 'A temperatura retal deve ser superior à ambiente.',
       hNote: 'Corpo padrão de 37,2 °C, modelo biexponencial de resfriamento. O aplicativo acrescenta um assistente do fator de correção, a regra de Glaister como controle e o registro no laudo.',
-      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175.',
+      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175. · Henssge C. Rectal temperature time of death nomogram: dependence of corrective factors on the body weight under stronger thermic insulation conditions. <i>Forensic Sci Int.</i> 1992;54(1):51–66.',
       glu: 'Glicose', lac: 'Lactato', matrix: 'Material', vit: 'humor vítreo', csf: 'líquor', tRes: 'Índice de Traub',
       tHyper: 'Hiperglicemia', tHyperT: 'Índice acima do limiar para {0} (> {1} mg/dl). O aplicativo recomenda acrescentar β-hidroxibutirato e HbA1c.',
       tLow: 'Índice baixo, não diagnóstico', tLowT: 'Uma soma abaixo de 160 mg/dl não prova hipoglicemia: a glicose cai após a morte por glicólise. O aplicativo explica como a hipoglicemia é comprovada.',
@@ -133,6 +138,7 @@
       cats: { thanatology: 'Tanatologia', trauma: 'Trauma', toxicology: 'Toxicologia', biochem: 'Bioquímica', cardio: 'Cardiopatologia', identity: 'Identificação', anthro: 'Antropologia', micro: 'Microscopia', tools: 'Ferramentas', 'case': 'Caso' }
     },
     pl: {
+      cfW: 'Współczynnik {0} dotyczy 70 kg, dla {1} kg wynosi <b>{2}</b> (Henssge 1992; w aplikacji od wersji Pro 5.10).',
       kK: 'Potas (K⁺) w ciele szklistym', vRes: 'od zgonu · Madea 1989', vCi: 'Przedział 95 %: <b>{0} do {1} h</b> (± 20 h)', vBelow: 'Wartość jest poniżej zakresu metod liniowych: K⁺ odpowiada bardzo krótkiemu PMI. Aplikacja nie podaje jej jako liczby.', vNeg: 'poniżej zakresu metody', vMeth: 'Metoda',
       vNote: 'Regresje liniowe obowiązują mniej więcej od 0 do 100 h po zgonie. Aplikacja dodaje model Zilg 2015 z wiekiem i temperaturą otoczenia oraz hipoksantynę jako kontrolę.',
       vCite: 'Sturner WQ, Gantner GE. The postmortem interval. A study of potassium in the vitreous humor. <i>Am J Clin Pathol.</i> 1964;42:137–144. · Madea B, Henssge C, Hönig W, Gerbracht A. References for determining the time of death by potassium in vitreous humor. <i>Forensic Sci Int.</i> 1989;40(3):231–243. · James RA, Hoadley PA, Sampson BG. Determination of the postmortem interval by sampling vitreous humour. <i>Am J Forensic Med Pathol.</i> 1997;18(2):158–162.',
@@ -146,7 +152,7 @@
       hImp: 'Przy tych danych ciało nie może być cieplejsze niż 37,2 °C; aplikacja zwraca wyjaśnienie, a nie liczbę.',
       hTa: 'Temperatura w odbytnicy musi być wyższa od temperatury otoczenia.',
       hNote: 'Ciało standardowe 37,2 °C, dwuwykładniczy model stygnięcia. Aplikacja dodaje asystenta współczynnika korekcyjnego, regułę Glaistera jako kontrolę i wpis do protokołu.',
-      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175.',
+      hCite: 'Henssge C. Death time estimation in case work I. The rectal temperature time of death nomogram. <i>Forensic Sci Int.</i> 1988;38(3–4):209–236. · Henssge C, Madea B. Estimation of the time since death in the early post-mortem period. <i>Forensic Sci Int.</i> 2004;144(2–3):167–175. · Henssge C. Rectal temperature time of death nomogram: dependence of corrective factors on the body weight under stronger thermic insulation conditions. <i>Forensic Sci Int.</i> 1992;54(1):51–66.',
       glu: 'Glukoza', lac: 'Mleczan', matrix: 'Materiał', vit: 'ciało szkliste', csf: 'PMR', tRes: 'Wskaźnik Trauba',
       tHyper: 'Hiperglikemia', tHyperT: 'Wskaźnik powyżej progu dla: {0} (> {1} mg/dl). Aplikacja zaleca dodać β-hydroksymaślan i HbA1c.',
       tLow: 'Niski wskaźnik, niediagnostyczny', tLowT: 'Suma poniżej 160 mg/dl nie dowodzi hipoglikemii: glukoza po śmierci spada w wyniku glikolizy. Aplikacja wyjaśnia, czym dowodzi się hipoglikemię.',
@@ -164,7 +170,9 @@
   function fmt(s) { var a = [].slice.call(arguments, 1); return s.replace(/\{(\d)\}/g, function (_, i) { return a[+i]; }); }
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
 
-    function Bval(f, M) { return -1.2815 * Math.pow(f * M, -0.625) + 0.0284; }
+    /* Korekčný faktor podľa hmotnosti: od 1,4 (Henssge 1992, rovnica 3 u Zirna a spol. 2026), rovnako ako v aplikácii. */
+  function fKg(f70, M) { return Math.pow(-1.2815 / ((Math.pow(M, -0.625) - 0.028) * (-3.24696 * Math.exp(-0.89959 * f70)) - 0.0354), 1.6) / M; }
+  function Bval(f, M) { return -1.2815 * Math.pow(f * M, -0.625) + 0.0284; }
   function Qmod(B, tt, cold) { return cold ? 1.25 * Math.exp(B * tt) - 0.25 * Math.exp(5 * B * tt) : 1.11 * Math.exp(B * tt) - 0.11 * Math.exp(10 * B * tt); }
   function solveT(Q, B, cold) {
     if (Qmod(B, 100, cold) > Q) return null;
@@ -211,7 +219,8 @@
         T.cfs.map(function (o) { return '<option value="' + o[0] + '">' + o[1] + '</option>'; }).join('') + '</select>';
       inp.appendChild(w);
       return function () {
-        var Tr = +document.getElementById('h_tr').value, Ta = +document.getElementById('h_ta').value, M = +document.getElementById('h_m').value, f = +document.getElementById('h_cf').value;
+        var Tr = +document.getElementById('h_tr').value, Ta = +document.getElementById('h_ta').value, M = +document.getElementById('h_m').value, f70 = +document.getElementById('h_cf').value;
+        var f = f70 >= 1.4 ? Math.round(fKg(f70, M) * 100) / 100 : f70;
         var html;
         if (Tr <= Ta) html = '<span class="n6-state warn">' + T.hTa + '</span>';
         else if (Tr >= 37.2) html = '<span class="n6-state warn">' + T.hImp + '</span>';
@@ -222,6 +231,7 @@
             var ci = ciHours(f, Q), lo = Math.max(0, t - ci), hi = t + ci;
             html = '<p class="n6-res"><span class="n6-grad">' + num(t, 1) + ' ' + T.h + '</span><small>' + T.ago + '</small></p>' +
               '<p class="n6-ci">' + fmt(T.ci, num(lo, 1), num(hi, 1), num(ci, 1)) + '</p>' + band(lo, hi, t, 0, Math.max(24, Math.ceil(hi / 6) * 6)) +
+              (f70 >= 1.4 ? '<p class="n6-note">' + fmt(T.cfW, num(f70, 1), num(M, 0), num(f, 2)) + '</p>' : '') +
               (Q < 0.2 ? '<span class="n6-state warn">' + T.hLate + '</span>' : '');
           }
         }

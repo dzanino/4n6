@@ -109,3 +109,24 @@
 .n6-hist details{margin-top:6px}
 .n6-hist ul.check{margin:14px 0 4px}
 .n6-hist ul.check li{margin-bottom:10px;line-height:1.6}
+
+/* Nové vo verzii 5.10 */
+.n6-badge{display:inline-block;border-radius:999px;padding:7px 14px;margin:0 0 14px;font:700 12.5px/1 var(--sans);letter-spacing:.06em;color:#0a1524!important;background:var(--grad)}
+.n6-new .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
+.n6-new .d{margin:0}
+.n6-new .btns{margin-top:22px}
+.n6-new-z{color:var(--muted);font-size:14.5px;margin:14px 0 0}
+.n6-ov{padding:22px 26px}
+.n6-ov-c{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 16px}
+.n6-ov-c span{color:#9ff0e3;font-weight:600;font-size:14.5px}
+.n6-ov-c b{font-family:var(--serif);color:#fff;font-size:clamp(22px,3.4vw,32px);font-weight:600;font-variant-numeric:tabular-nums}
+.n6-ov-rows{position:relative}
+.n6-ov-rows u{position:absolute;top:0;bottom:22px;left:40.5%;width:12.1%;background:rgba(95,224,207,.17);border-radius:8px;text-decoration:none}
+.n6-ov-row{position:relative;margin:0 0 14px}
+.n6-ov-t{font-size:14.5px;color:var(--muted)}
+.n6-ov-t b{color:#fff}
+.n6-ov-ax{position:relative;height:12px;margin:7px 0 5px;border-radius:999px;background:rgba(255,255,255,.07)}
+.n6-ov-ax i{position:absolute;top:0;bottom:0;border-radius:999px;background:var(--grad)}
+.n6-ov-w{font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
+.n6-ov .n6-note{margin:4px 0 0;font-size:13.5px}
+@media (max-width:860px){.n6-ov{padding:18px}}
